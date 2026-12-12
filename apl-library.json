@@ -1,0 +1,20 @@
+{
+  "name": "pyxform",
+  "package": "pyxform",
+  "version": "1.0.0",
+  "title": "مكتبة pyxform للغة APL",
+  "description": "مكتبة pyxform للغة APL. كلمات عربية للغة APL تلف حزمة pyxform.",
+  "entry": "pyxform_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyxform"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyxform"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyxform"
+}
